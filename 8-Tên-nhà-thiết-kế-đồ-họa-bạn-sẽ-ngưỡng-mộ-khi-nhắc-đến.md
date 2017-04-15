@@ -1,4 +1,4 @@
-Cho dù bạn là một nhà [thiết kế web](https://putadesign.vn) có kinh nghiệm hay chỉ mới bắt đầu, [www.putadesign.vn](https://putadesign.vn) chắc chắn bạn sẽ ngưỡng mộ 8 cái tên sau đây khi được nhắc đến, được xem là các nhà thiết kế đồ họa hiện đại, bạn sẽ học hỏi được rất nhiều từ phong cách, tư duy, đó cũng chính là xu hướng rất mới hiện nay, được các nhà thiết kế trên toàn thế giới lựa chọn để sáng tạo.
+Cho dù bạn là một nhà **thiết kế web** có kinh nghiệm hay chỉ mới bắt đầu, [www.putadesign.vn](https://putadesign.vn) chắc chắn bạn sẽ ngưỡng mộ 8 cái tên sau đây khi được nhắc đến, được xem là các nhà thiết kế đồ họa hiện đại, bạn sẽ học hỏi được rất nhiều từ phong cách, tư duy, đó cũng chính là xu hướng rất mới hiện nay, được các nhà thiết kế trên toàn thế giới lựa chọn để sáng tạo.
 
 Chip Kidd 
 

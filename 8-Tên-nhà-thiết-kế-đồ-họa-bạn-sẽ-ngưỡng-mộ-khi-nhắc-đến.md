@@ -22,13 +22,13 @@ Paul Rand
 
 
 
-Một số người coi Paul Rand là nhà thiết kế đồ họa tốt nhất và nổi tiếng nhất trong lịch sử . Sinh ra tại Brooklyn, New York, Paul Rand đã tham dự Liên hoan Nghệ thuật Sinh viên, bắt đầu tạo ra hình ảnh chứng khoán cho một nhóm cung cấp đồ họa cho báo và tạp chí. Ông nghiên cứu và sau đó dạy môn nghệ thuật thiết kế đồ họa tại Đại học Yale ở Connecticut. Năm 1972, ông được bổ nhiệm vào Hội trường Giám đốc Nghệ thuật New York Hall of Fame. Ông trở nên nổi tiếng với việc thiết kế một số biểu tượng cho: ABC, NeXT Computers, UPS, Báo chí Đại học Yale và nhiều công ty khác. Những thành tựu xuất sắc của Rand và cách tiếp cận thiết kế ban đầu của ông làm Steve Jobs cho rằng Paul là “nhà thiết kế đồ họa sống tuyệt vời nhất”.
+Một số người coi Paul Rand là nhà thiết kế đồ họa tốt nhất và nổi tiếng nhất trong lịch sử . Sinh ra tại Brooklyn, New York, Paul Rand đã tham dự Liên hoan Nghệ thuật Sinh viên, bắt đầu tạo ra hình ảnh chứng khoán cho một nhóm cung cấp đồ họa cho báo và tạp chí. Ông nghiên cứu và sau đó dạy môn nghệ thuật [thiết kế đồ họa](https://putadesign.vn/9-xu-huong-thiet-ke-do-hoa-ban-can-biet-den-trong-nam-2017.html) tại Đại học Yale ở Connecticut. Năm 1972, ông được bổ nhiệm vào Hội trường Giám đốc Nghệ thuật New York Hall of Fame. Ông trở nên nổi tiếng với việc thiết kế một số biểu tượng cho: ABC, NeXT Computers, UPS, Báo chí Đại học Yale và nhiều công ty khác. Những thành tựu xuất sắc của Rand và cách tiếp cận thiết kế ban đầu của ông làm Steve Jobs cho rằng Paul là “nhà thiết kế đồ họa sống tuyệt vời nhất”.
 
 Jonathan Ive
 
 
 
-PutaDesign chắc chắn bạn đã nghe nói về Jonathan Ive, Giám đốc thiết kế của Apple, ông cũng dẫn đầu các đội phần mềm. Người tạo ra Lindy MessagePad cho Apple đã trở thành nhân viên Apple toàn thời gian sau khi làm việc cho một công ty thiết kế tên là Roberts Weaver và Tangerine, một công ty thiết kế khởi nghiệp có trụ sở tại London. Công việc của Ive đã ảnh hưởng lớn đến toàn bộ công ty Apple: ông bắt đầu xu hướng giản dị với các sản phẩm Apple, mà ông là nhà thiết kế tài ba bậc nhất thế giới.
+[thietkewebnhatrang.xyz](http://thietkewebnhatrang.xyz) chắc chắn bạn đã nghe nói về Jonathan Ive, Giám đốc thiết kế của Apple, ông cũng dẫn đầu các đội phần mềm. Người tạo ra Lindy MessagePad cho Apple đã trở thành nhân viên Apple toàn thời gian sau khi làm việc cho một công ty thiết kế tên là Roberts Weaver và Tangerine, một công ty thiết kế khởi nghiệp có trụ sở tại London. Công việc của Ive đã ảnh hưởng lớn đến toàn bộ công ty Apple: ông bắt đầu xu hướng giản dị với các sản phẩm Apple, mà ông là nhà thiết kế tài ba bậc nhất thế giới.
 
 Greigman
 
